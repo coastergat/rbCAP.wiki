@@ -1,0 +1,3 @@
+**Quick wiki for RBY CAP that goes over game details not mentioned in [this spreadsheet](https://docs.google.com/spreadsheets/d/1B4zGi6cBzuy3Vrfhz59VJsjdXtS1Bh60UFUOwzBmVGQ/edit?gid=955529693#gid=955529693)**
+
+Work in progress...
