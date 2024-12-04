@@ -3,11 +3,15 @@
 ***
 
 ## Pokédex
-The Birthday Pokémon  |  1.4m  |  189.5kg
+The Birthday Pokémon  |  1.4m (4'07") |  189.5kg
 
 **RB** - Often given as birthday gifts, this POKEMON has a toxic bite that causes the skin to become cake-like.
 
 **Y**  - If it bites someone, they'll soon be turned to cake. It then devours the person whole.
+
+Catch Rate  - 45
+
+EXP Yield - 219
 
 ***
 
@@ -65,6 +69,9 @@ Trade for an Exeggutor on Cinnabar Island.***
 ![1712202629193](https://github.com/user-attachments/assets/a7801510-ab9d-4cb3-815d-44c35565b05a)
 ![corupcake_back](https://github.com/user-attachments/assets/6510e450-af3e-4e9e-82f6-e95e135cefa3)
 
+### Cry
+
+[Here](https://github.com/coastergat/rbCAP/blob/Set1/WikiContent/Corupcake.wav)
 
 
 
@@ -85,7 +92,4 @@ Trade for an Exeggutor on Cinnabar Island.***
 
 **The Faz** - Pokédex data, location, signature move name, extra flavor moves
 
-Wiki written by Coop :)
-
-
-
+**Coop** - Cry, EXP yield, catch rate, wiki page
