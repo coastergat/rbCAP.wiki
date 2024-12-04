@@ -63,7 +63,7 @@ Fire / Poison
 Corupcake is a single-stage Pokémon.**
 
 ### Location
-|Location       |Odds                  |
+|Location       |Acquisition           |
 |---------------|----------------------|
 |Cinnabar Island|Trade for Exeggutor***|
 
