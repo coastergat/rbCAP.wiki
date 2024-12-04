@@ -73,7 +73,7 @@ Trade for an Exeggutor on Cinnabar Island.***
 
 [Here](https://github.com/coastergat/rbCAP/blob/Set1/WikiContent/Corupcake.wav)
 
-
+***
 
 *Tradebacks are currently illegal in RBY CAP.
 
