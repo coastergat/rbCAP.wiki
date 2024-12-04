@@ -9,9 +9,9 @@ The XXX Pokémon  |  X.Xm (X'XX") |  XX.Xkg (XXlb)
 
 **Y**  - DEX ENTRY.
 
-Catch Rate  - XX
+_Catch Rate  - XX_
 
-EXP Yield - XXX
+_EXP Yield - XXX_
 
 ***
 
