@@ -26,17 +26,17 @@ Fire/Poison
 |43|Screech        |TM24|Thunderbolt |
 |47|Haze           |TM25|Thunder     |
 |58|Thrash         |TM31|Mimic       |
-|                  |TM33|Reflect     |
-|                  |TM34|Bide        |
-|                  |TM35|Metronome   |
-|                  |TM36|Selfdestruct|
-|                  |TM38|Fire Blast  |
-|                  |TM39|Swift       |
-|                  |TM42|Dream Eater |
-|                  |TM44|Rest        |
-|                  |TM47|Explosion   |
-|                  |TM49|Tri Attack  |
-|                  |TM50|Substitute  |
+|  |               |TM33|Reflect     |
+|  |               |TM34|Bide        |
+|  |               |TM35|Metronome   |
+|  |               |TM36|Selfdestruct|
+|  |               |TM38|Fire Blast  |
+|  |               |TM39|Swift       |
+|  |               |TM42|Dream Eater |
+|  |               |TM44|Rest        |
+|  |               |TM47|Explosion   |
+|  |               |TM49|Tri Attack  |
+|  |               |TM50|Substitute  |
 
 
 
