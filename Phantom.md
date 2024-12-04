@@ -66,8 +66,8 @@ Phantom is a single-stage Pokémon.**
 |Cerulean Cave - 2F|10% Walking |
 
 ### Sprites
-FRONT
-BACK
+![phantom](https://github.com/user-attachments/assets/609a2e42-49bf-477d-b86f-464f76238b19)
+![phantom_back](https://github.com/user-attachments/assets/38a62c6c-5263-4e89-acdb-bff93b739785)
 
 ### Cry
 
