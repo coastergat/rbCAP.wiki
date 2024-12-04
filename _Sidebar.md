@@ -1,0 +1,17 @@
+[Corupcake](https://github.com/coastergat/rbCAP/wiki/Corupcake)
+
+[Gargoyle](https://github.com/coastergat/rbCAP/wiki/Gargoyle)
+
+[Phantom](https://github.com/coastergat/rbCAP/wiki/Phantom)
+
+[Mandrelec](https://github.com/coastergat/rbCAP/wiki/Mandrelec)
+
+[Pineguin Prevo](https://github.com/coastergat/rbCAP/wiki/****)
+
+[Pineguin](https://github.com/coastergat/rbCAP/wiki/Pineguin)
+
+[Probosicle](https://github.com/coastergat/rbCAP/wiki/Probosicle)
+
+[Sparophim Prevo](https://github.com/coastergat/rbCAP/wiki/****)
+
+[Sparophim](https://github.com/coastergat/rbCAP/wiki/Sparophim)
