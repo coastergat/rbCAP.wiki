@@ -14,28 +14,30 @@ Fire/Poison
 |----|-----|-----|-----|-----|
 | 97 | 105 |  87 |  95 |  81 |
 
-|     Level Up     |      TMs/HMs     |
----------------------------------------
-| 1|Ember          |TM06|Toxic        |
-| 1|Poison Gas     |TM08|Body Slam    |
-|16|Smokescreen    |TM10
-|34|Confuse Ray    |TM15
-|36|Sugar Rush     |TM20
-|40|Lick           |TM21
-|42|Fire Spin      |TM23
-|43|Screech        |TM24
-|47|Haze           |TM25
-|58|Thrash         |TM31
-|                  |TM33
-|                  |TM34
-|                  |TM35
-|                  |TM36
-|                  |TM38
-|                  |TM39
-|                  |TM42
-|                  |TM44
-|                  |TM47
-|                  |TM49
+|  |  Level Up     |    |TMs/HMs     |
+|--|---------------|----|------------|
+| 1|Ember          |TM06|Toxic       |
+| 1|Poison Gas     |TM08|Body Slam   |
+|16|Smokescreen    |TM10|Double-Edge |
+|34|Confuse Ray    |TM15|Hyper Beam  |
+|36|Sugar Rush     |TM20|Rage        |
+|40|Lick           |TM21|Mega Drain  |
+|42|Fire Spin      |TM23|Dragon Rage |
+|43|Screech        |TM24|Thunderbolt |
+|47|Haze           |TM25|Thunder     |
+|58|Thrash         |TM31|Mimic       |
+|                  |TM33|Reflect     |
+|                  |TM34|Bide        |
+|                  |TM35|Metronome   |
+|                  |TM36|Selfdestruct|
+|                  |TM38|Fire Blast  |
+|                  |TM39|Swift       |
+|                  |TM42|Dream Eater |
+|                  |TM44|Rest        |
+|                  |TM47|Explosion   |
+|                  |TM49|Tri Attack  |
+|                  |TM50|Substitute  |
+
 
 
 
