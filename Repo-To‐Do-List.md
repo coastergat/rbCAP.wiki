@@ -1,0 +1,11 @@
+(In Order)
+- Add new sprites (Garg currently does not have a back sprite.)
+- Add custom moves
+- Finish custom cries
+- Implement encounters + trades
+- Prevent byte overflow from new mons
+- Edit trainer mons
+- Add linking chord
+- Add new dialogue
+- Add TM NPC
+- (Potentially) add tradebacks move tutor NPC
