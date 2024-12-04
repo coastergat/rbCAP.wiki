@@ -60,7 +60,7 @@ Fire / Poison
 |Amnesia            |Breeding          |
 
 ### Evolutions
-Corupcake is a single stage Pokémon.**
+Corupcake is a single-stage Pokémon.**
 
 ### Location
 Trade for an Exeggutor on Cinnabar Island.***
