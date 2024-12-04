@@ -63,7 +63,9 @@ XXX / XXX
 XXX**
 
 ### Location
-XXX
+|Location       |Acquisition           |
+|---------------|----------------------|
+|XXX            |XXX                   |
 
 ### Sprites
 FRONT
