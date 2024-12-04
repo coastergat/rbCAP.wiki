@@ -1,8 +1,8 @@
-## **CORUPCAKE**
+# **CORUPCAKE**
 
 ***
 
-### Pokédex
+## Pokédex
 The Birthday Pokémon  |  1.4m  |  189.5kg
 
 **RB** - Often given as birthday gifts, this POKEMON has a toxic bite that causes the skin to become cake-like.
@@ -11,14 +11,17 @@ The Birthday Pokémon  |  1.4m  |  189.5kg
 
 ***
 
-### Game Data
+## Game Data
 
-**Type** - Fire / Poison
+### Type
+Fire / Poison
 
+### Base Stats
 |  HP  |  ATK  |  DEF  |  SPC  |  SPE  |
 |------|-------|-------|-------|-------|
 |  97  |  105  |   87  |   95  |   81  |
 
+### Learnset
 |  |  Level Up      |    |TMs/HMs      |
 |--|----------------|----|-------------|
 | 1|Ember           |TM06|Toxic        |
@@ -43,13 +46,37 @@ The Birthday Pokémon  |  1.4m  |  189.5kg
 |  |                |TM49|Tri Attack   |
 |  |                |TM50|Substitute   |
 
-**Location** - Trade for an Exeggutor on Cinnabar Island.*
+|Tradeback Move*    |Acquisition       |
+|-------------------|------------------|
+|Pay Day            |Event             |
+|Roar               |Event             |
+|Flamethrower       |Crystal Move Tutor|
+|Headbutt           |Learned by TM     |          
+|Bite               |Breeding          |
+|Amnesia            |Breeding          |
 
-*Traded Corupcake is nicknamed LUMPY.
+### Evolutions
+Corupcake is a single stage Pokémon.**
+
+### Location
+Trade for an Exeggutor on Cinnabar Island.***
+
+### Sprites
+![1712202629193](https://github.com/user-attachments/assets/a7801510-ab9d-4cb3-815d-44c35565b05a)
+![corupcake_back](https://github.com/user-attachments/assets/6510e450-af3e-4e9e-82f6-e95e135cefa3)
+
+
+
+
+*Tradebacks are currently illegal in RBY CAP.
+
+**Existing CAPmons may receive pre-evolutions in future slates.
+
+***Traded Corupcake is nicknamed LUMPY.
 
 ***
 
-### Credits
+## Credits
 **zxgzxg** - Design and sprites
 
 **Sabelette** - Stats
