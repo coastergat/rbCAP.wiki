@@ -3,7 +3,7 @@
 ***
 
 ## Pokédex
-The Birthday Pokémon  |  1.4m (4'07") |  189.5kg (418lb)
+The Birthday Pokémon  |  1.4m (4'7") |  189.5kg (418lb)
 
 **RB** - Often given as birthday gifts, this POKEMON has a toxic bite that causes the skin to become cake-like.
 
@@ -63,7 +63,9 @@ Fire / Poison
 Corupcake is a single-stage Pokémon.**
 
 ### Location
-Trade for an Exeggutor on Cinnabar Island.***
+|Location       |Odds                  |
+|---------------|----------------------|
+|Cinnabar Island|Trade for Exeggutor***|
 
 ### Sprites
 ![1712202629193](https://github.com/user-attachments/assets/a7801510-ab9d-4cb3-815d-44c35565b05a)
