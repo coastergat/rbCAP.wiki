@@ -25,39 +25,43 @@ Dragon / Fighting
 |------|-------|-------|-------|-------|
 | 111  |  111  |  99   |  99   |  66   |
 
-### Learnset (CURRENTLY CORUP'S, INCORRECT)
+### Learnset
 |  |  Level Up      |    |TMs/HMs      |
 |--|----------------|----|-------------|
-| 1|Rage            |TM06|Toxic        |
-| 1|Low Kick        |TM08|Body Slam    |
-|16|Smokescreen     |TM10|Double-Edge  |
-|34|Confuse Ray     |TM15|Hyper Beam   |
-|36|Sugar Rush      |TM20|Rage         |
-|40|Lick            |TM21|Mega Drain   |
-|42|Fire Spin       |TM23|Dragon Rage  |
-|43|Screech         |TM24|Thunderbolt  |
-|47|Haze            |TM25|Thunder      |
-|58|Thrash          |TM31|Mimic        |
-|  |                |TM33|Reflect      |
+| 1|Rage            |TM01|Mega Punch   |
+| 1|Low Kick        |TM04|Whirlwind    |
+|32|Karate Chop     |TM05|Mega Kick    |
+|42|Supersonic      |TM06|Toxic        |
+|44|Marble Fist     |TM08|Body Slam    |
+|57|Razor Wind      |TM09|Take Down    |
+|67|Rock Slide      |TM10|Double-Edge  |
+|70|Submission      |TM17|Submission   |
+|  |                |TM20|Rage         |
+|  |                |TM23|Dragon Rage  |
+|  |                |TM26|Earthquake   |
+|  |                |TM31|Mimic        |
+|  |                |TM32|Double Team  |
 |  |                |TM34|Bide         |
 |  |                |TM35|Metronome    |
-|  |                |TM36|Selfdestruct |
 |  |                |TM38|Fire Blast   |
-|  |                |TM39|Swift        |
-|  |                |TM42|Dream Eater  |
+|  |                |TM43|Sky Attack   |
 |  |                |TM44|Rest         |
-|  |                |TM47|Explosion    |
-|  |                |TM49|Tri Attack   |
 |  |                |TM50|Substitute   |
+|  |                |HM02|Fly          |
+|  |                |TM04|Strength     |
 
 |Tradeback Move*    |Acquisition       |
 |-------------------|------------------|
-|Pay Day            |Event             |
-|Roar               |Event             |
-|Flamethrower       |Crystal Move Tutor|
-|Headbutt           |Learned by TM     |          
-|Bite               |Breeding          |
-|Amnesia            |Breeding          |
+|Ice Punch          |Learned by TM     |
+|Thunder Punch      |Learned by TM     |
+|Fire Punch         |Learned by TM     |
+|Headbutt           |Learned by TM     |
+|Rolling Kick       |Breeding          |          
+|Agility            |Breeding          |
+|Meditate           |Breeding          |
+|Agility            |Breeding          |
+|Meditate           |Breeding          |
+|Thrash             |Breeding          |
 
 ### Evolutions
 Gargoyle is a single-stage Pokémon.**
@@ -66,8 +70,8 @@ Gargoyle is a single-stage Pokémon.**
 Pokémon Mansion (Stated to be static but this conflicts with Sparophim, so TBD.)
 
 ### Sprites
-FRONT
-BACK
+![image](https://github.com/user-attachments/assets/dfeb2aa1-7a93-41cb-8d4e-a8d3645eb424)
+(Currently no back sprite.)
 
 ### Cry
 
@@ -82,12 +86,10 @@ BACK
 ***
 
 ## Credits
-**NAME** - CREDIT
+**The Faz** - Design, sprites, Pokédex data, location, signature move name, extra flavor moves
 
-**NAME** - CREDIT
+**Sablette** - Stats
 
-**NAME** - CREDIT
+**eshe0** - Notable moves
 
-**NAME** - CREDIT
-
-**NAME** - CREDIT
+**Coop** - Cry, EXP yield, catch rate, wiki page
