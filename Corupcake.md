@@ -1,5 +1,8 @@
 ## **CORUPCAKE**
 
+***
+
+### Pokédex
 The Birthday Pokémon  |  1.4m  |  189.5kg
 
 **RB** - Often given as birthday gifts, this POKEMON has a toxic bite that causes the skin to become cake-like.
@@ -8,13 +11,13 @@ The Birthday Pokémon  |  1.4m  |  189.5kg
 
 ***
 
-**Fire** / **Poison**
+### Game Data
+
+**Type** - Fire / Poison
 
 |  HP  |  ATK  |  DEF  |  SPC  |  SPE  |
 |------|-------|-------|-------|-------|
 |  97  |  105  |   87  |   95  |   81  |
-
-
 
 |  |  Level Up      |    |TMs/HMs      |
 |--|----------------|----|-------------|
