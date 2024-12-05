@@ -63,7 +63,7 @@ Electric
 Mandrelec is a single-stage Pokémon.**
 
 ### Location
-|Location|Odds         |
+|Location|Acquisition  |
 |--------|-------------|
 |Route 10|Fishing - 20%|
 |Route 15|Fishing - 20%|
@@ -87,4 +87,12 @@ BACK
 ## Credits
 **zxgzxg** - Design and sprites
 
-TO BE ADDED
+**gastlies** - Stats
+
+**PalpitoadChamp** - Notable moves
+
+**Bedal Roscoe** - Name and design concept
+
+**pac** - Pokédex data, location, extra flavor moves
+
+**Coop** - Cry, EXP yield, catch rate, wiki page
