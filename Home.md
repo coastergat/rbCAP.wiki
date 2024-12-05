@@ -1,5 +1,12 @@
 # RBY CAP Wiki
 
+Please use sidebar for better navigation.
+
+
+***
+
+## CAPmons
+
 [Corupcake](https://github.com/coastergat/rbCAP/wiki/Corupcake)
 
 [Gargoyle](https://github.com/coastergat/rbCAP/wiki/Gargoyle)
@@ -14,6 +21,15 @@
 
 [Sparophim](https://github.com/coastergat/rbCAP/wiki/Sparophim)
 
+## Signature Moves
+
+[Sugar Rush](https://github.com/coastergat/rbCAP/wiki/Sugar-Rush)
+
+[Marble Fist](https://github.com/coastergat/rbCAP/wiki/Marble-Fist)
+
+[Camouflage](https://github.com/coastergat/rbCAP/wiki/Camouflage)
+
+[Icicle](https://github.com/coastergat/rbCAP/wiki/Icicle)
 
 ***
 
