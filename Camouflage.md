@@ -2,9 +2,11 @@
 
 **Type** - Grass
 
-**Base Power** - 80
+**BP** - 80
 
 **Accuracy** - 100%
+
+**PP** - 10 (Max 16)
 
 **Effect** - User cannot be hit turn 1, strikes turn 2.
 
