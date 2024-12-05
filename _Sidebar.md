@@ -1,4 +1,6 @@
-### CAPmons
+### Quicknav
+
+## CAPmons
 
 [Corupcake](https://github.com/coastergat/rbCAP/wiki/Corupcake)
 
@@ -17,3 +19,14 @@
 [Sparophim Prevo](https://github.com/coastergat/rbCAP/wiki/****)
 
 [Sparophim](https://github.com/coastergat/rbCAP/wiki/Sparophim)
+
+
+## Signature Moves
+
+[Sugar Rush](https://github.com/coastergat/rbCAP/wiki/Sugar-Rush)
+
+[Marble Fist](https://github.com/coastergat/rbCAP/wiki/Marble-Fist)
+
+[Camouflage](https://github.com/coastergat/rbCAP/wiki/Camouflage)
+
+[Icicle](https://github.com/coastergat/rbCAP/wiki/Icicle)
