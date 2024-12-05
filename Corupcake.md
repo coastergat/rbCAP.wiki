@@ -32,7 +32,7 @@ Fire / Poison
 | 1|Poison Gas      |TM08|Body Slam    |
 |16|Smokescreen     |TM10|Double-Edge  |
 |34|Confuse Ray     |TM15|Hyper Beam   |
-|36|Sugar Rush      |TM20|Rage         |
+|36|[**Sugar Rush**](https://github.com/coastergat/rbCAP/wiki/Sugar-Rush)|TM20|Rage         |
 |40|Lick            |TM21|Mega Drain   |
 |42|Fire Spin       |TM23|Dragon Rage  |
 |43|Screech         |TM24|Thunderbolt  |
