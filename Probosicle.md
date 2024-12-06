@@ -64,8 +64,8 @@ Probosicle is a single-stage Pokémon.**
 |Seafoam Islands|Red Exclusive, working out floor odds...|
 
 ### Sprites
-![image](https://github.com/user-attachments/assets/7495d44e-d3ab-40e1-a472-de9c62bf29c1)
-![image](https://github.com/user-attachments/assets/7149616c-4f5f-4871-9387-ee6d21a19387)
+![Probosicle](https://github.com/user-attachments/assets/9e7be2b7-9018-434a-9f80-a30aaf09be8e)
+![ProbosicleBack](https://github.com/user-attachments/assets/b6fd4469-cf42-40a4-960d-339b027927ac)
 (Sprites are slightly outdated, were updated to prevent backdrop blending.)
 
 ### Cry
