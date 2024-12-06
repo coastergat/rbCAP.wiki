@@ -1,4 +1,4 @@
-# **PROBOSICLE WIP**
+# **PROBOSICLE**
 
 ***
 
