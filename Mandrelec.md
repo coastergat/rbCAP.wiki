@@ -49,7 +49,7 @@ Electric
 |  |                |TM44|Rest         |
 |  |                |TM48|Rock Slide   |
 |  |                |TM50|Substitute   |
-|  |                |HM01|Flash        |
+|  |                |HM05|Flash        |
 
 |Tradeback Move*    |Acquisition       |
 |-------------------|------------------|
