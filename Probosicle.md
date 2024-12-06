@@ -29,51 +29,48 @@ Bug / Ice
 |  |  Level Up      |    |TMs/HMs      |
 |--|----------------|----|-------------|
 | 1|Tackle          |TM06|Toxic        |
-| 1|Harden          |TM08|Body Slam    |
-| 1|String Shot     |TM10|Double-Edge  |
-|34|Confuse Ray     |TM15|Hyper Beam   |
-|36|Sugar Rush      |TM20|Rage         |
-|40|Lick            |TM21|Mega Drain   |
-|42|Fire Spin       |TM23|Dragon Rage  |
-|43|Screech         |TM24|Thunderbolt  |
-|47|Haze            |TM25|Thunder      |
-|58|Thrash          |TM31|Mimic        |
-|  |                |TM33|Reflect      |
+| 1|Harden          |TM07|Horn Drill   |
+| 1|String Shot     |TM08|Body Slam    |
+|16|Mega Drain      |TM09|Take Down    |
+|21|Aurora Beam     |TM10|Double Edge  |
+|34|Spike Cannon    |TM13|Ice Beam     |
+|36|Slash           |TM14|Blizzard     |
+|39|[**Icicle**](https://github.com/coastergat/rbCAP/wiki/Icicle)|TM15|Hyper Beam  |
+|51|Mist            |TM19|Seismic Toss |
+|54|Haze            |TM20|Rage         |
+|  |                |TM21|Mega Drain   |
+|  |                |TM31|Mimic        |
+|  |                |TM32|Double Team  |
 |  |                |TM34|Bide         |
-|  |                |TM35|Metronome    |
-|  |                |TM36|Selfdestruct |
-|  |                |TM38|Fire Blast   |
-|  |                |TM39|Swift        |
-|  |                |TM42|Dream Eater  |
+|  |                |TM40|Skull Bash   |
 |  |                |TM44|Rest         |
-|  |                |TM47|Explosion    |
-|  |                |TM49|Tri Attack   |
 |  |                |TM50|Substitute   |
+|  |                |HM01|Cut          |
 
 |Tradeback Move*    |Acquisition       |
 |-------------------|------------------|
-|Pay Day            |Event             |
-|Roar               |Event             |
-|Flamethrower       |Crystal Move Tutor|
-|Headbutt           |Learned by TM     |          
-|Bite               |Breeding          |
-|Amnesia            |Breeding          |
+|Headbutt           |Learned by TM     |
+|Defense Curl       |Breeding          |
+|Lick               |Breeding          |
+|Leech Life         |Breeding          |         
+|Thrash             |Breeding          |
 
 ### Evolutions
-XXX**
+Probosicle is a single-stage Pokémon.**
 
 ### Location
-|Location       |Acquisition           |
-|---------------|----------------------|
-|XXX            |XXX                   |
+|Location       |Acquisition                             |
+|---------------|----------------------------------------|
+|Seafoam Islands|Red Exclusive, working out floor odds...|
 
 ### Sprites
-FRONT
-BACK
+![image](https://github.com/user-attachments/assets/7495d44e-d3ab-40e1-a472-de9c62bf29c1)
+![image](https://github.com/user-attachments/assets/7149616c-4f5f-4871-9387-ee6d21a19387)
+(Sprites are slightly outdated, were updated to prevent backdrop blending.)
 
 ### Cry
 
-[Here](LINK)
+[Here](https://github.com/coastergat/rbCAP/blob/Set1/WikiContent/Probosicle.wav)
 
 ***
 
@@ -86,10 +83,6 @@ BACK
 ## Credits
 **Coop** - Design, sprites, cry, EXP yield, catch rate, wiki page
 
-**NAME** - CREDIT
+**gastlies** - Stats and notable moves
 
-**NAME** - CREDIT
-
-**NAME** - CREDIT
-
-**NAME** - CREDIT
+**The Faz** - Pokédex data, location, signature move name, extra flavor moves
