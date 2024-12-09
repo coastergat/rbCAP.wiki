@@ -10,7 +10,7 @@
 
 [Mandrelec](https://github.com/coastergat/rbCAP/wiki/Mandrelec)
 
-[Pineguin Prevo](https://github.com/coastergat/rbCAP/wiki/Spriguin)
+[Spriguin](https://github.com/coastergat/rbCAP/wiki/Spriguin)
 
 [Pineguin](https://github.com/coastergat/rbCAP/wiki/Pineguin)
 
