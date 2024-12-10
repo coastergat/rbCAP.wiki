@@ -61,9 +61,9 @@ Grass / Ice
 Evolves from ___ at level 29.
 
 ### Location
-|Location       |Acquisition                |
-|---------------|---------------------------|
-|Evolve         |Evolve from ___ at level 29|
+|Location       |Acquisition                     |
+|---------------|--------------------------------|
+|Evolve         |Evolve from [Spriguin](https://github.com/coastergat/rbCAP/wiki/Spriguin) at level 29|
 
 ### Sprites
 ![1230 sin título_20240812210049](https://github.com/user-attachments/assets/98f24de2-7f61-4a7d-bded-6ecf24ca30aa)
